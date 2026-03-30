@@ -13,6 +13,6 @@ logins.usernames("bazil")
 logins.passwords(1234)
 logins.click_login()
 
-time.sleep(3)
+time.sleep(5)
 
 driver.quit()
